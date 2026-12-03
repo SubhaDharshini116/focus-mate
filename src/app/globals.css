@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-deep-purple: #382477;
+  --color-royal-purple: #7044E8;
+  --color-lavender: #A78BFA;
+  --color-soft-lavender: #F7F4FF;
+  --color-pure-white: #FFFFFF;
+
+  --color-success-green: #22C55E;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #166534;
+
+  --color-teal: #14B8A6;
+  --color-teal-container: #CCFBF1;
+  --color-on-teal-container: #115E59;
+
+  --color-warm-orange: #F59E0B;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #92400E;
+
+  --color-soft-pink: #FCE7F3;
+  --color-on-soft-pink: #831843;
+
+  --color-dark-navy: #211B45;
+
+  --color-light-primary: #5722CF;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #7044E8;
+  --color-light-on-primary-container: #EBE1FF;
+  --color-light-primary-soft: #EDE9FE;
+  --color-light-on-primary-soft: #382477;
+
+  --color-light-error: #BA1A1A;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F7F4FF;
+  --color-light-surface: #F7F4FF;
+  --color-light-surface-container-low: #F7F1FF;
+  --color-light-surface-container: #F1EBFF;
+  --color-light-surface-container-high: #EBE5FF;
+  --color-light-surface-container-highest: #E5DEFF;
+  --color-light-on-surface-variant: #494455;
+  --color-light-outline: #7A7486;
+  --color-light-outline-variant: #E5DEFF;
+
+  --font-display: var(--font-poppins), "Poppins", sans-serif;
+  --font-metric: var(--font-poppins), "Poppins", sans-serif;
+  --font-headline: var(--font-poppins), "Poppins", sans-serif;
+  --font-title: var(--font-poppins), "Poppins", sans-serif;
+  --font-nav: var(--font-poppins), "Poppins", sans-serif;
+  --font-label: var(--font-poppins), "Poppins", sans-serif;
+  --font-body: var(--font-commissioner), "Commissioner", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-page-margin: 32px;
+}
+
+@layer utilities {
+  .text-timer-display {
+    font-size: 64px;
+    line-height: 72px;
+    letter-spacing: -1px;
+    font-weight: 700;
+  }
+  .text-display-lg {
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+  }
+  .text-metric-lg {
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+  }
+  .text-headline-lg {
+    font-size: 26px;
+    line-height: 34px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+  }
+  .text-title-lg {
+    font-size: 21px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-nav-item {
+    font-size: 17px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+  .text-label-lg {
+    font-size: 17px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-label-md {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.1px;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 17px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-sm {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+
+  @media (max-width: 640px) {
+    .text-display-lg {
+      font-size: 28px;
+      line-height: 34px;
+      letter-spacing: -0.25px;
+    }
+    .text-metric-lg {
+      font-size: 28px;
+      line-height: 34px;
+      letter-spacing: -0.25px;
+    }
+    .text-timer-display {
+      font-size: 48px;
+      line-height: 54px;
+      letter-spacing: -0.75px;
+    }
+  }
+}
+
+html,
+body {
+  background-color: #f7f4ff;
+  color: #211b45;
+  font-family: var(--font-commissioner), "Commissioner", sans-serif;
+}
+
+.card-shadow {
+  box-shadow: 0 8px 24px -4px rgba(56, 36, 119, 0.06);
+}
